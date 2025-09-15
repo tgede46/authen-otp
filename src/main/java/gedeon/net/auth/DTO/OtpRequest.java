@@ -1,0 +1,23 @@
+package gedeon.net.auth.DTO;
+
+public class OtpRequest {
+    private String username;
+    private String otp;
+    // getters et setters
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    public String getOtp() {
+        return otp;
+    }
+
+    public void setOtp(String otp) {
+        this.otp = otp;
+    }
+}
